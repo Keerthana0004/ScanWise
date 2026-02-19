@@ -1,0 +1,15 @@
+# Virtual environments
+venv/
+
+# Datasets
+dataset2/
+dataset2_processed/
+*.pkl
+*.zip
+
+# Logs & cache
+__pycache__/
+*.log
+
+# OS junk
+.DS_Store
